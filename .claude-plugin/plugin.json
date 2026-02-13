@@ -1,0 +1,11 @@
+{
+  "name": "auto-dev",
+  "description": "Auto-Dev automatic development system based on task queues - 自动开发系统",
+  "version": "1.0.0",
+  "author": {
+    "name": "Opcode Enhanced",
+    "email": "auto-dev@opcode.local"
+  },
+  "license": "MIT",
+  "keywords": ["automation", "task-queue", "development", "workflow"]
+}
