@@ -1,0 +1,55 @@
+{
+  "project": {
+    "name": "AI自动开发项目",
+    "description": "基于Anthropic论文的全自动开发系统",
+    "created": "2026-02-13",
+    "model": "GLM-5"
+  },
+  "status": {
+    "phase": "initialization",
+    "currentTaskIndex": 0,
+    "totalCompleted": 0,
+    "lastUpdated": "2026-02-13T14:00:00Z"
+  },
+  "tasks": [
+    {
+      "id": 1,
+      "priority": "critical",
+      "category": "setup",
+      "description": "初始化项目环境和目录结构",
+      "steps": [
+        "检查当前工作目录",
+        "创建必要的项目目录",
+        "初始化Git仓库",
+        "创建基础配置文件"
+      ],
+      "status": "pending",
+      "assignedAt": null,
+      "completedAt": null,
+      "notes": ""
+    },
+    {
+      "id": 2,
+      "priority": "high",
+      "category": "setup",
+      "description": "分析项目需求并创建功能列表",
+      "steps": [
+        "读取用户需求",
+        "分解为具体功能点",
+        "创建feature_list.json",
+        "所有功能标记为pending"
+      ],
+      "status": "pending",
+      "assignedAt": null,
+      "completedAt": null,
+      "notes": ""
+    }
+  ],
+  "featureList": [],
+  "rules": {
+    "maxTasksPerSession": 1,
+    "requireTestBeforeComplete": true,
+    "requireGitCommit": true,
+    "requireProgressUpdate": true
+  }
+}

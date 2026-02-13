@@ -1,0 +1,53 @@
+{
+  "project": "AI自动开发项目",
+  "version": "1.0.0",
+  "features": [
+    {
+      "id": "F001",
+      "category": "core",
+      "description": "用户可以创建新的项目",
+      "steps": [
+        "打开应用",
+        "点击新建项目按钮",
+        "输入项目名称",
+        "确认创建",
+        "验证项目出现在列表中"
+      ],
+      "passes": false,
+      "priority": "critical"
+    },
+    {
+      "id": "F002",
+      "category": "core",
+      "description": "用户可以编辑项目信息",
+      "steps": [
+        "选择一个项目",
+        "点击编辑按钮",
+        "修改项目信息",
+        "保存更改",
+        "验证更改已生效"
+      ],
+      "passes": false,
+      "priority": "high"
+    },
+    {
+      "id": "F003",
+      "category": "ui",
+      "description": "界面支持深色/浅色主题切换",
+      "steps": [
+        "打开设置页面",
+        "找到主题切换选项",
+        "切换到深色主题",
+        "验证界面颜色变化",
+        "切换回浅色主题",
+        "验证主题已恢复"
+      ],
+      "passes": false,
+      "priority": "medium"
+    }
+  ],
+  "rules": {
+    "updatePolicy": "只允许修改 passes 字段",
+    "forbidden": "禁止删除或编辑测试步骤"
+  }
+}
